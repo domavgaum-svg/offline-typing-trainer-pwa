@@ -1,0 +1,19 @@
+{
+  "name": "كاتب النخبة | Antigravity Type",
+  "short_name": "Antigravity Type",
+  "description": "المدرب العلمي لاكتساب سرعة الطباعة باللمس باللغتين العربية والإنجليزية — 100% أوفلاين",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#191b1d",
+  "theme_color": "#191b1d",
+  "dir": "auto",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
